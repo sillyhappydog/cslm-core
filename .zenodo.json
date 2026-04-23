@@ -1,0 +1,41 @@
+{
+  "title": "CSLM: Cognitive Stability Landscape Model — A Dynamical Framework for Cognitive Stability, Collapse, and Navigability",
+  "description": "A dynamical framework that describes cognitive states as positions on a stability landscape, governed by gradient descent, stochastic noise, and energy injection. Ten cognitive-philosophical concepts are formally re-defined as dynamical properties of this landscape. The framework extends to a multi-surface system where multiple duty-separated potential surfaces act simultaneously on a shared state vector.",
+  "creators": [
+    {
+      "name": "Michino, Yu",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "upload_type": "publication",
+  "publication_type": "workingpaper",
+  "license": {
+    "id": "CC-BY-SA-4.0"
+  },
+  "keywords": [
+    "cognitive dynamics",
+    "stability landscape",
+    "multi-objective optimization",
+    "potential surface",
+    "dynamical systems",
+    "cognitive science",
+    "computational cognitive modeling"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "2604.19740",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "2604.07729",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "2110.00668",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}
