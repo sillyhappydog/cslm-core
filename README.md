@@ -1,5 +1,7 @@
 # CSLM — Cognitive Stability Landscape Model
 
+[![DOI](https://zenodo.org/badge/1218711558.svg)](https://doi.org/10.5281/zenodo.19806580)
+
 A dynamical framework that describes cognitive states as positions on a stability landscape, governed by gradient descent, stochastic noise, and energy injection.
 
 ## Overview
@@ -49,4 +51,5 @@ If you reference this work, please cite:
 Michino, Y. (2026). Cognitive Stability Landscape Model: A Dynamical Framework
 for Cognitive Stability, Collapse, and Navigability. Working Paper.
 https://github.com/sillyhappydog/cslm-core
+https://doi.org/10.5281/zenodo.19806580
 ```
